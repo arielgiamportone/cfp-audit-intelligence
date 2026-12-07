@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="Banner de cfp-audit-intelligence"/>
+
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 # CFP Audit Intelligence Platform
 
 **Plataforma de Auditoría Inteligente del Consejo Federal Pesquero de Argentina**
