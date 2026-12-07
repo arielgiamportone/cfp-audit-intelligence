@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: software
+title: "cfp-audit-intelligence: auditoría con IA de las actas del Consejo Federal Pesquero"
+abstract: >-
+  Plataforma de auditoría con RAG y LLM multiproveedor de las actas del Consejo Federal Pesquero argentino, contrastadas con las recomendaciones del INIDEP. FastAPI y Streamlit. Trabajo Final del Máster en Desarrollo con IA (The BIG school, 2026).
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+version: 0.2.0
+date-released: "2026-08-21"
+license: MIT
+repository-code: "https://github.com/arielgiamportone/cfp-audit-intelligence"
+url: "https://cfp-audit-intelligence-um5xi4fkkiyq2gtuownvuz.streamlit.app"
+keywords:
+  - "fisheries management"
+  - "RAG"
+  - "LLM"
+  - "Argentina"
+  - "INIDEP"
+  - "Consejo Federal Pesquero"
