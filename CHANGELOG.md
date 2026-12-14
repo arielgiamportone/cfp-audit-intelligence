@@ -4,6 +4,16 @@ Todos los cambios notables de este proyecto se documentan aquí.
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 [Versionado Semántico](https://semver.org/lang/es/).
 
+## [Sin publicar]
+
+### Añadido
+- `portal.yaml`: manifiesto que leen el Portal de datos pesqueros (UTN) y los demás proyectos (versión,
+  estado, endpoints con su estabilidad, especies compartidas con el catálogo común de MarArg).
+  `tests/test_portal.py` comprueba que coincida con el código.
+
+### Corregido
+- La versión de `pyproject.toml` y `CITATION.cff` (0.2.0) pasa a 0.5.0, la última publicada en este registro.
+
 ## [0.5.0] — 2026-08
 
 ### Añadido

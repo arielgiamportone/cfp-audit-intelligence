@@ -388,6 +388,8 @@ El proyecto está diseñado para escalar del **modo demo** (entrega TFM) al **mo
 
 La arquitectura por capas, los contratos de datos, el pipeline idempotente (hashing SHA256, *provenance chain*) y el `docker-compose` permiten esta transición **sin reescritura**: basta con proveer infraestructura y presupuesto de API. El diseño demo↔producción es deliberado y forma parte de la estrategia del proyecto.
 
+**Integración con otros proyectos.** CFP Audit Intelligence es el módulo de gobernanza del Portal de datos pesqueros que se propone a la UTN, junto con MarArg y Trawl Design Lab. [`portal.yaml`](portal.yaml) declara la versión, los endpoints estables y las especies que comparte con el catálogo común de MarArg; una prueba comprueba que coincida con el código.
+
 ---
 
 ## Variables de Entorno

@@ -10,7 +10,7 @@ authors:
   - family-names: Giamportone
     given-names: Ariel Luján
     orcid: "https://orcid.org/0009-0000-1607-9743"
-version: 0.2.0
+version: 0.5.0
 date-released: "2026-08-21"
 license: MIT
 repository-code: "https://github.com/arielgiamportone/cfp-audit-intelligence"

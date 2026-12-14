@@ -1,0 +1,51 @@
+# Manifiesto para el Portal de datos pesqueros (UTN) y los demás proyectos del ecosistema.
+# Formato «manifiesto-portal/1»: el portal lo lee de la rama principal para saber qué versión hay, qué
+# ofrece y qué cambió, sin despertar servicios. Se actualiza en el mismo PR que cambia la versión;
+# tests/test_portal.py comprueba que coincida con el código.
+formato: manifiesto-portal/1
+id: cfp-audit
+nombre: CFP Audit Intelligence
+modulo: Gobernanza y cuotas
+version: 0.5.0                       # = pyproject.toml y CITATION.cff
+fecha: 2026-08-21
+estado: produccion                   # produccion | beta | investigacion | archivado
+cambios: CHANGELOG.md
+doi: null
+licencia: {codigo: MIT}
+
+cadencia:
+  corpus: manual                     # actas y resoluciones del CFP 2024-25; sin actualización automática aún
+
+interfaces:
+  app: https://cfp-audit-intelligence-um5xi4fkkiyq2gtuownvuz.streamlit.app
+  api:
+    url: null                        # sin despliegue público; corre con docker compose
+    version_api: 0.3.0               # = FastAPI(version=...) en src/api/main.py
+    endpoints:
+      - {ruta: /health, estabilidad: estable}
+      - {ruta: /actas, estabilidad: estable}
+      - {ruta: "/actas/{acta_id}", estabilidad: estable}
+      - {ruta: "/actas/{acta_id}/resoluciones", estabilidad: estable}
+      - {ruta: /entidades, estabilidad: experimental}
+      - {ruta: "/entidades/{entidad_id}", estabilidad: experimental}
+      - {ruta: /alertas, estabilidad: estable}
+      - {ruta: /alertas/resumen, estabilidad: estable}
+      - {ruta: /alertas/evaluar, estabilidad: experimental}
+      - {ruta: "/alertas/{alerta_id}/resolver", estabilidad: experimental}
+      - {ruta: /inidep/evaluaciones, estabilidad: estable}
+      - {ruta: /inidep/comparaciones, estabilidad: estable}     # CBA del INIDEP frente a CMP del CFP
+      - {ruta: /analysis/ner, estabilidad: experimental}
+      - {ruta: /analysis/stats, estabilidad: experimental}
+
+# Con qué proyectos se cruzan los códigos. Las especies de ESPECIE_SIPA_MAP
+# (src/acquisition/sipa_scraper.py) tienen su equivalencia en el catálogo común de MarArg.
+relaciones:
+  - proyecto: mararg
+    por: especies
+    archivo: src/mararg/referencia/equivalencias.csv
+    codigos: [merluza_hubbsi, langostino, calamar_illex, merluza_negra, centolla, abadejo, polaca, vieira]
+
+fuentes:
+  - {nombre: "Actas y resoluciones del Consejo Federal Pesquero", url: "https://cfp.gob.ar/actas-cfp"}
+  - {nombre: "Repositorio institucional del INIDEP (Mar Abierto)", url: "https://marabierto.inidep.edu.ar"}
+  - {nombre: "Desembarques, Subsecretaría de Pesca y Acuicultura (SIPA)"}
