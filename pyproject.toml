@@ -4,7 +4,7 @@ build-backend = "setuptools.backends.legacy:build"
 
 [project]
 name = "cfp-audit-intelligence"
-version = "0.2.0"
+version = "0.5.0"
 description = "Plataforma de auditoría inteligente de actas del Consejo Federal Pesquero de Argentina"
 readme = "README.md"
 requires-python = ">=3.10"

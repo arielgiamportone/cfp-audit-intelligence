@@ -51,7 +51,7 @@ jobs:
         run: |
           pip install --upgrade pip
           pip install pytest pytest-cov
-          pip install loguru tenacity pandas requests beautifulsoup4 lxml
+          pip install loguru tenacity pandas requests beautifulsoup4 lxml pyyaml
           pip install "fastapi>=0.111.0" "uvicorn[standard]>=0.30.0" httpx
           pip install "pydantic>=2.5.0" "pydantic-settings>=2.1.0"
           pip install "spacy>=3.7.0"
