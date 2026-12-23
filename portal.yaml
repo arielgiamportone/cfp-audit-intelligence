@@ -1,4 +1,4 @@
-# Manifiesto para el Portal de datos pesqueros (UTN) y los demás proyectos del ecosistema.
+# Manifiesto para el Portal de datos pesqueros y los demás proyectos del ecosistema.
 # Formato «manifiesto-portal/1»: el portal lo lee de la rama principal para saber qué versión hay, qué
 # ofrece y qué cambió, sin despertar servicios. Se actualiza en el mismo PR que cambia la versión;
 # tests/test_portal.py comprueba que coincida con el código.
