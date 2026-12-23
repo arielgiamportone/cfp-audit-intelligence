@@ -389,7 +389,7 @@ The project is designed to scale from **demo mode** (TFM submission) to **produc
 The layered architecture, data contracts, idempotent pipeline (SHA256 hashing, *provenance chain*) and `docker-compose` allow this transition **without rewriting**: it only requires providing infrastructure and API budget. The demo↔production design is deliberate and part of the project's strategy.
 
 
-**Integration with other projects.** CFP Audit Intelligence is the governance module of the Fisheries Data Portal proposed to UTN, together with MarArg and Trawl Design Lab. [`portal.yaml`](portal.yaml) states the version, the stable endpoints and the species shared with MarArg's common catalog; a test checks it against the code.
+**Integration with other projects.** CFP Audit Intelligence is the governance module of the Fisheries Data Portal, a proposal in preparation, together with MarArg and Trawl Design Lab. [`portal.yaml`](portal.yaml) states the version, the stable endpoints and the species shared with MarArg's common catalog; a test checks it against the code.
 
 ---
 
